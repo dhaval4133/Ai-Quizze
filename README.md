@@ -24,12 +24,6 @@
 - MongoDB collections: `quizzes`, `submissions`.
 - Models in `src/models/`.
 
-## Docker
-- Build and run:
-  ```sh
-  docker build -t ai-quizzer-backend .
-  docker run -p 4000:4000 --env-file .env ai-quizzer-backend
-  ```
 
 ## Known Issues
 - AI features are mocked for demo.
